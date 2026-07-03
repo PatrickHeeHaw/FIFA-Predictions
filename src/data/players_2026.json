@@ -1,0 +1,65 @@
+{
+  "_note": "Bundled fallback snapshot of star players per team (top ~20). Used to compute squad value and as a roster anchor for injury weights. Live data overrides when API key is set.",
+  "data": [
+    {"id": 101, "name": "Lionel Messi",       "short_name": "L. Messi",    "position": "FWD", "team_id": 1,  "country_code": "AR", "country_name": "Argentina",     "height_cm": 170, "jersey_number": 10, "rating": 7.8},
+    {"id": 102, "name": "Julián Álvarez",     "short_name": "J. Álvarez",  "position": "FWD", "team_id": 1,  "country_code": "AR", "country_name": "Argentina",     "height_cm": 170, "jersey_number": 9,  "rating": 7.6},
+    {"id": 103, "name": "Emiliano Martínez",  "short_name": "E. Martínez", "position": "GK",  "team_id": 1,  "country_code": "AR", "country_name": "Argentina",     "height_cm": 195, "jersey_number": 23, "rating": 7.5},
+
+    {"id": 201, "name": "Vinícius Júnior",   "short_name": "Vini Jr.",    "position": "FWD", "team_id": 5,  "country_code": "BR", "country_name": "Brazil",        "height_cm": 176, "jersey_number": 7,  "rating": 8.2},
+    {"id": 202, "name": "Rodrygo",            "short_name": "Rodrygo",     "position": "FWD", "team_id": 5,  "country_code": "BR", "country_name": "Brazil",        "height_cm": 174, "jersey_number": 10, "rating": 7.7},
+    {"id": 203, "name": "Bruno Guimarães",    "short_name": "B. Guimarães","position": "MID", "team_id": 5,  "country_code": "BR", "country_name": "Brazil",        "height_cm": 185, "jersey_number": 17, "rating": 7.6},
+    {"id": 204, "name": "Marquinhos",         "short_name": "Marquinhos",  "position": "DEF", "team_id": 5,  "country_code": "BR", "country_name": "Brazil",        "height_cm": 183, "jersey_number": 4,  "rating": 7.5},
+    {"id": 205, "name": "Alisson",            "short_name": "Alisson",     "position": "GK",  "team_id": 5,  "country_code": "BR", "country_name": "Brazil",        "height_cm": 191, "jersey_number": 1,  "rating": 7.6},
+
+    {"id": 301, "name": "Kylian Mbappé",      "short_name": "Mbappé",      "position": "FWD", "team_id": 16, "country_code": "FR", "country_name": "France",         "height_cm": 178, "jersey_number": 10, "rating": 8.3},
+    {"id": 302, "name": "Ousmane Dembélé",    "short_name": "Dembélé",     "position": "FWD", "team_id": 16, "country_code": "FR", "country_name": "France",         "height_cm": 178, "jersey_number": 11, "rating": 7.7},
+    {"id": 303, "name": "Aurélien Tchouaméni","short_name": "Tchouaméni",  "position": "MID", "team_id": 16, "country_code": "FR", "country_name": "France",         "height_cm": 187, "jersey_number": 8,  "rating": 7.6},
+    {"id": 304, "name": "William Saliba",     "short_name": "Saliba",      "position": "DEF", "team_id": 16, "country_code": "FR", "country_name": "France",         "height_cm": 193, "jersey_number": 17, "rating": 7.7},
+    {"id": 305, "name": "Mike Maignan",       "short_name": "Maignan",     "position": "GK",  "team_id": 16, "country_code": "FR", "country_name": "France",         "height_cm": 191, "jersey_number": 16, "rating": 7.6},
+
+    {"id": 401, "name": "Jude Bellingham",   "short_name": "Bellingham",  "position": "MID", "team_id": 15, "country_code": "GB-ENG", "country_name": "England", "height_cm": 186, "jersey_number": 10, "rating": 8.1},
+    {"id": 402, "name": "Bukayo Saka",        "short_name": "Saka",        "position": "FWD", "team_id": 15, "country_code": "GB-ENG", "country_name": "England", "height_cm": 178, "jersey_number": 17, "rating": 7.8},
+    {"id": 403, "name": "Phil Foden",         "short_name": "Foden",       "position": "MID", "team_id": 15, "country_code": "GB-ENG", "country_name": "England", "height_cm": 171, "jersey_number": 11, "rating": 7.7},
+    {"id": 404, "name": "Declan Rice",        "short_name": "Rice",        "position": "MID", "team_id": 15, "country_code": "GB-ENG", "country_name": "England", "height_cm": 188, "jersey_number": 4,  "rating": 7.6},
+    {"id": 405, "name": "Jordan Pickford",    "short_name": "Pickford",    "position": "GK",  "team_id": 15, "country_code": "GB-ENG", "country_name": "England", "height_cm": 185, "jersey_number": 1,  "rating": 7.2},
+
+    {"id": 501, "name": "Florian Wirtz",      "short_name": "Wirtz",       "position": "MID", "team_id": 17, "country_code": "DE", "country_name": "Germany",        "height_cm": 187, "jersey_number": 17, "rating": 7.8},
+    {"id": 502, "name": "Jamal Musiala",      "short_name": "Musiala",     "position": "MID", "team_id": 17, "country_code": "DE", "country_name": "Germany",        "height_cm": 184, "jersey_number": 10, "rating": 7.9},
+    {"id": 503, "name": "Kai Havertz",        "short_name": "Havertz",     "position": "FWD", "team_id": 17, "country_code": "DE", "country_name": "Germany",        "height_cm": 193, "jersey_number": 7,  "rating": 7.4},
+    {"id": 504, "name": "Antonio Rüdiger",    "short_name": "Rüdiger",     "position": "DEF", "team_id": 17, "country_code": "DE", "country_name": "Germany",        "height_cm": 190, "jersey_number": 2,  "rating": 7.5},
+
+    {"id": 601, "name": "Lamine Yamal",       "short_name": "Yamal",       "position": "FWD", "team_id": 42, "country_code": "ES", "country_name": "Spain",          "height_cm": 178, "jersey_number": 19, "rating": 8.1},
+    {"id": 602, "name": "Pedri",              "short_name": "Pedri",       "position": "MID", "team_id": 42, "country_code": "ES", "country_name": "Spain",          "height_cm": 184, "jersey_number": 8,  "rating": 7.8},
+    {"id": 603, "name": "Rodri",              "short_name": "Rodri",       "position": "MID", "team_id": 42, "country_code": "ES", "country_name": "Spain",          "height_cm": 190, "jersey_number": 16, "rating": 7.9},
+    {"id": 604, "name": "Dani Carvajal",      "short_name": "Carvajal",    "position": "DEF", "team_id": 42, "country_code": "ES", "country_name": "Spain",          "height_cm": 173, "jersey_number": 2,  "rating": 7.4},
+
+    {"id": 701, "name": "Cristiano Ronaldo",  "short_name": "Ronaldo",     "position": "FWD", "team_id": 34, "country_code": "PT", "country_name": "Portugal",       "height_cm": 187, "jersey_number": 7,  "rating": 7.3},
+    {"id": 702, "name": "Bruno Fernandes",    "short_name": "B. Fernandes","position": "MID", "team_id": 34, "country_code": "PT", "country_name": "Portugal",       "height_cm": 179, "jersey_number": 8,  "rating": 7.7},
+    {"id": 703, "name": "Rúben Dias",         "short_name": "Rúben Dias",  "position": "DEF", "team_id": 34, "country_code": "PT", "country_name": "Portugal",       "height_cm": 187, "jersey_number": 4,  "rating": 7.6},
+    {"id": 704, "name": "Diogo Jota",         "short_name": "Jota",        "position": "FWD", "team_id": 34, "country_code": "PT", "country_name": "Portugal",       "height_cm": 178, "jersey_number": 21, "rating": 7.4},
+
+    {"id": 801, "name": "Lautaro Martínez",   "short_name": "L. Martínez", "position": "FWD", "team_id": 47, "country_code": "UY", "country_name": "Uruguay",        "height_cm": 174, "jersey_number": 11, "rating": 7.5},
+    {"id": 802, "name": "Federico Valverde",  "short_name": "Valverde",    "position": "MID", "team_id": 47, "country_code": "UY", "country_name": "Uruguay",        "height_cm": 182, "jersey_number": 15, "rating": 7.8},
+
+    {"id": 901, "name": "Erling Haaland",     "short_name": "Haaland",     "position": "FWD", "team_id": 30, "country_code": "NO", "country_name": "Norway",         "height_cm": 195, "jersey_number": 9,  "rating": 8.4},
+    {"id": 902, "name": "Martin Ødegaard",    "short_name": "Ødegaard",    "position": "MID", "team_id": 30, "country_code": "NO", "country_name": "Norway",         "height_cm": 178, "jersey_number": 10, "rating": 7.7},
+
+    {"id": 1001, "name": "Kevin De Bruyne",   "short_name": "De Bruyne",   "position": "MID", "team_id": 4,  "country_code": "BE", "country_name": "Belgium",        "height_cm": 181, "jersey_number": 7,  "rating": 7.6},
+    {"id": 1002, "name": "Romelu Lukaku",     "short_name": "Lukaku",      "position": "FWD", "team_id": 4,  "country_code": "BE", "country_name": "Belgium",        "height_cm": 190, "jersey_number": 9,  "rating": 7.3},
+
+    {"id": 1101, "name": "Luka Modrić",      "short_name": "Modrić",      "position": "MID", "team_id": 10, "country_code": "HR", "country_name": "Croatia",        "height_cm": 172, "jersey_number": 10, "rating": 7.4},
+    {"id": 1102, "name": "Joško Gvardiol",    "short_name": "Gvardiol",    "position": "DEF", "team_id": 10, "country_code": "HR", "country_name": "Croatia",        "height_cm": 185, "jersey_number": 24, "rating": 7.7},
+
+    {"id": 1201, "name": "Achraf Hakimi",     "short_name": "Hakimi",      "position": "DEF", "team_id": 26, "country_code": "MA", "country_name": "Morocco",        "height_cm": 181, "jersey_number": 2,  "rating": 7.7},
+    {"id": 1202, "name": "Sofyan Amrabat",    "short_name": "Amrabat",     "position": "MID", "team_id": 26, "country_code": "MA", "country_name": "Morocco",        "height_cm": 187, "jersey_number": 4,  "rating": 7.4},
+
+    {"id": 1301, "name": "Christian Pulisic", "short_name": "Pulisic",     "position": "FWD", "team_id": 46, "country_code": "US", "country_name": "United States",  "height_cm": 178, "jersey_number": 10, "rating": 7.3},
+    {"id": 1302, "name": "Tyler Adams",       "short_name": "Adams",       "position": "MID", "team_id": 46, "country_code": "US", "country_name": "United States",  "height_cm": 175, "jersey_number": 4,  "rating": 7.0},
+    {"id": 1303, "name": "Matt Turner",       "short_name": "Turner",      "position": "GK",  "team_id": 46, "country_code": "US", "country_name": "United States",  "height_cm": 191, "jersey_number": 1,  "rating": 6.9},
+
+    {"id": 1401, "name": "Hirving Lozano",    "short_name": "Lozano",      "position": "FWD", "team_id": 25, "country_code": "MX", "country_name": "Mexico",         "height_cm": 175, "jersey_number": 22, "rating": 7.2},
+    {"id": 1402, "name": "Edson Álvarez",     "short_name": "E. Álvarez",  "position": "MID", "team_id": 25, "country_code": "MX", "country_name": "Mexico",         "height_cm": 187, "jersey_number": 4,  "rating": 7.3},
+
+    {"id": 1501, "name": "Alphonso Davies",   "short_name": "Davies",      "position": "DEF", "team_id": 7,  "country_code": "CA", "country_name": "Canada",         "height_cm": 183, "jersey_number": 19, "rating": 7.6}
+  ]
+}

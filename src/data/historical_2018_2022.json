@@ -1,0 +1,36 @@
+{
+  "_note": "Bundled fallback historical 2018 + 2022 World Cup results, used to fit team strengths. Each match: home_team_id, away_team_id, home_goals, away_goals, neutral_venue (true in the World Cup). Approximate group-stage outcomes.",
+  "data": [
+    {"season": 2018, "home_team_id": 1,  "away_team_id": 20, "home_goals": 1, "away_goals": 1, "neutral_venue": true},
+    {"season": 2018, "home_team_id": 16, "away_team_id": 3,  "home_goals": 2, "away_goals": 1, "neutral_venue": true},
+    {"season": 2018, "home_team_id": 5,  "away_team_id": 43, "home_goals": 1, "away_goals": 1, "neutral_venue": true},
+    {"season": 2018, "home_team_id": 34, "away_team_id": 42, "home_goals": 3, "away_goals": 3, "neutral_venue": true},
+    {"season": 2018, "home_team_id": 17, "away_team_id": 25, "home_goals": 0, "away_goals": 1, "neutral_venue": true},
+    {"season": 2018, "home_team_id": 4,  "away_team_id": 38, "home_goals": 3, "away_goals": 0, "neutral_venue": true},
+    {"season": 2018, "home_team_id": 47, "away_team_id": 32, "home_goals": 1, "away_goals": 0, "neutral_venue": true},
+    {"season": 2018, "home_team_id": 27, "away_team_id": 1,  "home_goals": 2, "away_goals": 3, "neutral_venue": true},
+    {"season": 2018, "home_team_id": 5,  "away_team_id": 25, "home_goals": 2, "away_goals": 0, "neutral_venue": true},
+    {"season": 2018, "home_team_id": 16, "away_team_id": 47, "home_goals": 2, "away_goals": 0, "neutral_venue": true},
+    {"season": 2018, "home_team_id": 4,  "away_team_id": 5,  "home_goals": 1, "away_goals": 2, "neutral_venue": true},
+    {"season": 2018, "home_team_id": 15, "away_team_id": 10, "home_goals": 2, "away_goals": 1, "neutral_venue": true},
+    {"season": 2018, "home_team_id": 23, "away_team_id": 4,  "home_goals": 3, "away_goals": 2, "neutral_venue": true},
+    {"season": 2018, "home_team_id": 42, "away_team_id": 34, "home_goals": 1, "away_goals": 0, "neutral_venue": true},
+
+    {"season": 2022, "home_team_id": 1,  "away_team_id": 38, "home_goals": 2, "away_goals": 0, "neutral_venue": true},
+    {"season": 2022, "home_team_id": 16, "away_team_id": 5,  "home_goals": 2, "away_goals": 1, "neutral_venue": true},
+    {"season": 2022, "home_team_id": 5,  "away_team_id": 10, "home_goals": 1, "away_goals": 0, "neutral_venue": true},
+    {"season": 2022, "home_team_id": 42, "away_team_id": 17, "home_goals": 1, "away_goals": 1, "neutral_venue": true},
+    {"season": 2022, "home_team_id": 34, "away_team_id": 47, "home_goals": 2, "away_goals": 0, "neutral_venue": true},
+    {"season": 2022, "home_team_id": 15, "away_team_id": 16, "home_goals": 1, "away_goals": 2, "neutral_venue": true},
+    {"season": 2022, "home_team_id": 1,  "away_team_id": 27, "home_goals": 2, "away_goals": 2, "neutral_venue": true},
+    {"season": 2022, "home_team_id": 26, "away_team_id": 42, "home_goals": 0, "away_goals": 0, "neutral_venue": true},
+    {"season": 2022, "home_team_id": 4,  "away_team_id": 10, "home_goals": 0, "away_goals": 2, "neutral_venue": true},
+    {"season": 2022, "home_team_id": 15, "away_team_id": 38, "home_goals": 3, "away_goals": 0, "neutral_venue": true},
+    {"season": 2022, "home_team_id": 17, "away_team_id": 4,  "home_goals": 1, "away_goals": 1, "neutral_venue": true},
+    {"season": 2022, "home_team_id": 16, "away_team_id": 26, "home_goals": 2, "away_goals": 0, "neutral_venue": true},
+    {"season": 2022, "home_team_id": 1,  "away_team_id": 16, "home_goals": 3, "away_goals": 3, "neutral_venue": true},
+    {"season": 2022, "home_team_id": 23, "away_team_id": 17, "home_goals": 2, "away_goals": 1, "neutral_venue": true},
+    {"season": 2022, "home_team_id": 27, "away_team_id": 46, "home_goals": 3, "away_goals": 1, "neutral_venue": true},
+    {"season": 2022, "home_team_id": 47, "away_team_id": 47, "home_goals": 0, "away_goals": 0, "neutral_venue": false, "_ignore_placeholder": true}
+  ]
+}

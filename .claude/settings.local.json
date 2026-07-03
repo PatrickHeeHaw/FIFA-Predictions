@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" \"https://api.balldontlie.io/fifa/worldcup/v1/teams?seasons[]=2026\")",
+      "Bash(curl -s \"https://api.balldontlie.io/fifa/worldcup/v1/teams?seasons[]=2026\")"
+    ]
+  }
+}

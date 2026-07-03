@@ -1,0 +1,11 @@
+{
+  "_note": "Bundled fallback snapshot of notable player injuries at the 2026 World Cup. Live data overrides when API key is set.",
+  "data": [
+    {"id": 1, "season": 2026, "player_id": 701, "team_id": 34, "position": "FWD", "injury_type": "Hamstring strain",  "status": "GTD", "updated_at": "2026-07-01T10:00:00Z"},
+    {"id": 2, "season": 2026, "player_id": 1101,"team_id": 10, "position": "MID", "injury_type": "Calf tightness",    "status": "GTD", "updated_at": "2026-07-01T11:00:00Z"},
+    {"id": 3, "season": 2026, "player_id": 401, "team_id": 15, "position": "MID", "injury_type": "Ankle knock",       "status": "OUT",  "updated_at": "2026-07-01T18:00:00Z"},
+    {"id": 4, "season": 2026, "player_id": 1402,"team_id": 25, "position": "MID", "injury_type": "Yellow-card accumulation", "status": "OUT",  "updated_at": "2026-07-01T20:00:00Z"},
+    {"id": 5, "season": 2026, "player_id": 1303,"team_id": 46, "position": "GK",  "injury_type": "Thumb contusion",   "status": "GTD", "updated_at": "2026-07-01T16:00:00Z"},
+    {"id": 6, "season": 2026, "player_id": 503, "team_id": 17, "position": "FWD", "injury_type": "Illness",           "status": "GTD", "updated_at": "2026-07-01T22:00:00Z"}
+  ]
+}

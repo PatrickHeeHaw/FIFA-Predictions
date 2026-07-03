@@ -1,0 +1,29 @@
+{
+  "_note": "Bundled fallback snapshot of group-stage standings (representative snippet). Used only for display; the model itself reads matches and team_match_stats.",
+  "data": [
+    {"season": 2026, "team_id": 5,  "group": "A", "position": 1, "played": 3, "won": 3, "drawn": 0, "lost": 0, "goals_for": 7, "goals_against": 1, "goal_difference": 6, "points": 9},
+    {"season": 2026, "team_id": 23, "group": "A", "position": 2, "played": 3, "won": 2, "drawn": 0, "lost": 1, "goals_for": 4, "goals_against": 3, "goal_difference": 1, "points": 6},
+    {"season": 2026, "team_id": 7,  "group": "B", "position": 1, "played": 3, "won": 2, "drawn": 1, "lost": 0, "goals_for": 5, "goals_against": 2, "goal_difference": 3, "points": 7},
+    {"season": 2026, "team_id": 40, "group": "B", "position": 2, "played": 3, "won": 1, "drawn": 1, "lost": 1, "goals_for": 2, "goals_against": 3, "goal_difference": -1, "points": 4},
+    {"season": 2026, "team_id": 16, "group": "C", "position": 1, "played": 3, "won": 3, "drawn": 0, "lost": 0, "goals_for": 8, "goals_against": 1, "goal_difference": 7, "points": 9},
+    {"season": 2026, "team_id": 30, "group": "C", "position": 2, "played": 3, "won": 2, "drawn": 0, "lost": 1, "goals_for": 5, "goals_against": 4, "goal_difference": 1, "points": 6},
+    {"season": 2026, "team_id": 25, "group": "D", "position": 1, "played": 3, "won": 2, "drawn": 1, "lost": 0, "goals_for": 4, "goals_against": 1, "goal_difference": 3, "points": 7},
+    {"season": 2026, "team_id": 13, "group": "D", "position": 2, "played": 3, "won": 2, "drawn": 0, "lost": 1, "goals_for": 5, "goals_against": 3, "goal_difference": 2, "points": 6},
+    {"season": 2026, "team_id": 1,  "group": "E", "position": 1, "played": 3, "won": 2, "drawn": 1, "lost": 0, "goals_for": 5, "goals_against": 2, "goal_difference": 3, "points": 7},
+    {"season": 2026, "team_id": 8,  "group": "E", "position": 2, "played": 3, "won": 1, "drawn": 1, "lost": 1, "goals_for": 2, "goals_against": 2, "goal_difference": 0, "points": 4},
+    {"season": 2026, "team_id": 15, "group": "F", "position": 1, "played": 3, "won": 3, "drawn": 0, "lost": 0, "goals_for": 6, "goals_against": 1, "goal_difference": 5, "points": 9},
+    {"season": 2026, "team_id": 18, "group": "F", "position": 2, "played": 3, "won": 1, "drawn": 1, "lost": 1, "goals_for": 2, "goals_against": 3, "goal_difference": -1, "points": 4},
+    {"season": 2026, "team_id": 42, "group": "G", "position": 1, "played": 3, "won": 2, "drawn": 1, "lost": 0, "goals_for": 5, "goals_against": 2, "goal_difference": 3, "points": 7},
+    {"season": 2026, "team_id": 3,  "group": "G", "position": 2, "played": 3, "won": 2, "drawn": 0, "lost": 1, "goals_for": 4, "goals_against": 3, "goal_difference": 1, "points": 6},
+    {"season": 2026, "team_id": 17, "group": "H", "position": 1, "played": 3, "won": 2, "drawn": 1, "lost": 0, "goals_for": 6, "goals_against": 2, "goal_difference": 4, "points": 7},
+    {"season": 2026, "team_id": 44, "group": "H", "position": 2, "played": 3, "won": 1, "drawn": 1, "lost": 1, "goals_for": 3, "goals_against": 3, "goal_difference": 0, "points": 4},
+    {"season": 2026, "team_id": 34, "group": "I", "position": 1, "played": 3, "won": 2, "drawn": 1, "lost": 0, "goals_for": 4, "goals_against": 1, "goal_difference": 3, "points": 7},
+    {"season": 2026, "team_id": 10, "group": "I", "position": 2, "played": 3, "won": 1, "drawn": 2, "lost": 0, "goals_for": 3, "goals_against": 2, "goal_difference": 1, "points": 5},
+    {"season": 2026, "team_id": 4,  "group": "J", "position": 1, "played": 3, "won": 2, "drawn": 1, "lost": 0, "goals_for": 5, "goals_against": 2, "goal_difference": 3, "points": 7},
+    {"season": 2026, "team_id": 38, "group": "J", "position": 2, "played": 3, "won": 1, "drawn": 1, "lost": 1, "goals_for": 3, "goals_against": 3, "goal_difference": 0, "points": 4},
+    {"season": 2026, "team_id": 47, "group": "K", "position": 1, "played": 3, "won": 2, "drawn": 1, "lost": 0, "goals_for": 4, "goals_against": 1, "goal_difference": 3, "points": 7},
+    {"season": 2026, "team_id": 9,  "group": "K", "position": 2, "played": 3, "won": 1, "drawn": 1, "lost": 1, "goals_for": 2, "goals_against": 2, "goal_difference": 0, "points": 4},
+    {"season": 2026, "team_id": 26, "group": "L", "position": 1, "played": 3, "won": 2, "drawn": 1, "lost": 0, "goals_for": 3, "goals_against": 1, "goal_difference": 2, "points": 7},
+    {"season": 2026, "team_id": 27, "group": "L", "position": 2, "played": 3, "won": 1, "drawn": 1, "lost": 1, "goals_for": 2, "goals_against": 2, "goal_difference": 0, "points": 4}
+  ]
+}
