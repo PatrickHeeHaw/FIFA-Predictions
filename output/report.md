@@ -1,44 +1,44 @@
 # FIFA World Cup 2026 — Winner Prediction
 
-Generated with `5,000` Monte Carlo simulations.
+Generated with `20,000` Monte Carlo simulations.
 Data source: bundled fallback (set BALLDONTLIE_API_KEY for live data).
 
 ## Top 10
 
 | Rank | Team | Champion | R16 | QF | SF | Final |
 |---:|---|---:|---:|---:|---:|---:|
-| 1 | France |  16.5% |  78.4% |  49.1% |  29.1% |  16.5% |
-| 2 | Brazil |  15.8% |  70.0% |  47.9% |  27.6% |  15.8% |
-| 3 | England |  10.6% |  82.9% |  39.7% |  20.4% |  10.6% |
-| 4 | Egypt |   6.4% |  31.8% |  17.1% |  11.7% |   6.4% |
-| 5 | Austria |   6.1% |  37.3% |  25.9% |  12.3% |   6.1% |
-| 6 | Cape Verde |   6.0% |  32.9% |  16.7% |  10.8% |   6.0% |
-| 7 | Colombia |   5.4% |  29.7% |  15.7% |   9.9% |   5.4% |
-| 8 | Australia |   4.4% |  24.3% |  12.3% |   8.4% |   4.4% |
-| 9 | Spain |   3.9% |  28.1% |  18.3% |   8.1% |   3.9% |
-| 10 | Belgium |   3.7% |  69.6% |  29.5% |   9.9% |   3.7% |
+| 1 | France |  17.6% |  78.6% |  50.4% |  30.1% |  17.6% |
+| 2 | Brazil |  15.9% |  69.6% |  48.1% |  27.3% |  15.9% |
+| 3 | England |  10.1% |  82.8% |  38.9% |  20.2% |  10.1% |
+| 4 | Austria |   6.4% |  38.0% |  26.0% |  12.5% |   6.4% |
+| 5 | Egypt |   6.3% |  32.2% |  17.6% |  11.7% |   6.3% |
+| 6 | Cape Verde |   5.7% |  32.2% |  16.6% |  10.6% |   5.7% |
+| 7 | Colombia |   5.3% |  29.8% |  15.7% |  10.0% |   5.3% |
+| 8 | Australia |   4.0% |  24.6% |  12.1% |   7.8% |   4.0% |
+| 9 | Spain |   3.8% |  28.1% |  18.1% |   8.1% |   3.8% |
+| 10 | Belgium |   3.8% |  70.1% |  30.1% |  10.6% |   3.8% |
 
 ## Full table
 
-- France: 16.46%
-- Brazil: 15.82%
-- England: 10.60%
-- Egypt: 6.42%
-- Austria: 6.14%
-- Cape Verde: 6.02%
-- Colombia: 5.40%
-- Australia: 4.36%
-- Spain: 3.90%
-- Belgium: 3.68%
-- Italy: 3.54%
-- Switzerland: 2.94%
-- Canada: 2.78%
-- Ghana: 2.70%
-- Paraguay: 2.64%
-- Morocco: 1.92%
-- Argentina: 1.70%
-- Portugal: 0.88%
-- Croatia: 0.82%
-- Norway: 0.72%
-- United States: 0.40%
-- Mexico: 0.16%
+- France: 17.62%
+- Brazil: 15.86%
+- England: 10.12%
+- Austria: 6.40%
+- Egypt: 6.31%
+- Cape Verde: 5.67%
+- Colombia: 5.33%
+- Australia: 3.98%
+- Spain: 3.83%
+- Belgium: 3.82%
+- Italy: 3.43%
+- Canada: 2.99%
+- Ghana: 2.63%
+- Paraguay: 2.54%
+- Switzerland: 2.50%
+- Morocco: 1.93%
+- Argentina: 1.81%
+- Croatia: 1.19%
+- Norway: 0.76%
+- Portugal: 0.74%
+- United States: 0.36%
+- Mexico: 0.15%

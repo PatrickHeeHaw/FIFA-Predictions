@@ -198,10 +198,16 @@ def main() -> int:
     # 8) Format and emit
     rows = format_predictions(result, team_lookup)
     _print_table(rows)
+    # If the user passed an absolute path, honor it; otherwise drop
+    # into ./output/ alongside the script.
     out_dir = Path(__file__).parent / "output"
     out_dir.mkdir(exist_ok=True)
-    csv_path = out_dir / Path(args.csv).name
-    report_path = out_dir / Path(args.report).name
+    csv_path = Path(args.csv)
+    if not csv_path.is_absolute():
+        csv_path = out_dir / csv_path.name
+    report_path = Path(args.report)
+    if not report_path.is_absolute():
+        report_path = out_dir / report_path.name
     _write_csv(rows, csv_path)
     _write_report(rows, report_path, args.sims, used_fallback)
     print(f"\n[output] {csv_path}")
