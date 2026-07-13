@@ -231,9 +231,14 @@ def simulate_tournament(
     }
 
 
-def format_predictions(result: dict, team_lookup: dict[int, dict]) -> list[dict]:
+def format_predictions(
+    result: dict,
+    team_lookup: dict[int, dict],
+    confidence_lookup: dict[int, str] | None = None,
+) -> list[dict]:
     """Return a sorted list of {team, win_prob, ...} dicts for reporting."""
     n_sims = result["n_sims"]
+    confidence_lookup = confidence_lookup or {}
     rows = []
     for tid, wins in result["win_counts"].items():
         team = team_lookup.get(tid, {"name": f"Team {tid}"})
@@ -242,6 +247,7 @@ def format_predictions(result: dict, team_lookup: dict[int, dict]) -> list[dict]
             "team": team.get("name", f"Team {tid}"),
             "abbr": team.get("abbreviation", ""),
             "win_prob": wins / n_sims,
+            "confidence": confidence_lookup.get(tid, "low"),
         }
         for r, counts in result["round_counts"].items():
             row[f"reach_{r}"] = counts.get(tid, 0) / n_sims
